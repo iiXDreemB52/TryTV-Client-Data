@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-09T12:52:39+00:00",
+  "checkedAt": "2026-12-10T04:14:55+00:00",
   "intervalMinutes": 30,
   "consecutiveFailuresRequired": 2,
   "consecutiveSuccessesRequired": 2,
@@ -16,7 +16,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_307",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -29,12 +29,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://animezid.org/category.php?cat=disney-arabic": {
       "name": "أنمي زد - أفلام ديزني بالفصحى",
@@ -45,12 +45,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://animezid.org/category.php?cat=disney-masr": {
       "name": "أنمي زد - أفلام ديزني بالمصري",
@@ -61,12 +61,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://animezid.org/category.php?cat=disney-series": {
       "name": "أنمي زد - مسلسلات ديزني",
@@ -77,12 +77,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://animezid.org/category.php?cat=dubbed-animation": {
       "name": "أنمي زد - أفلام أنيميشن مدبلجة",
@@ -93,12 +93,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://animezid.org/category.php?cat=dubbed-anime": {
       "name": "أنمي زد - المدبلج",
@@ -109,12 +109,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://animezid.org/category.php?cat=spacetoon": {
       "name": "أنمي زد - أعمال سبيستون",
@@ -125,12 +125,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://fussshaar.rest/": {
       "name": "Fushaar - فشار",
@@ -143,7 +143,7 @@
       "availabilityReason": "native_probe_unavailable",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -156,12 +156,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://laroza.garden/": {
       "name": "Larooza",
@@ -174,7 +174,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -189,7 +189,7 @@
       "availabilityReason": "cross_domain_redirect",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -204,7 +204,7 @@
       "availabilityReason": "native_listing_empty_or_failed",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -219,7 +219,7 @@
       "availabilityReason": "cross_domain_redirect",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -232,12 +232,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     },
     "https://stardima-ov.anime.com.im/aflam": {
       "name": "ستارديما",
@@ -250,7 +250,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -265,7 +265,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -280,7 +280,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -295,7 +295,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -310,7 +310,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -325,7 +325,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_301",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -340,7 +340,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_403",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -355,7 +355,7 @@
       "availabilityReason": "verified_native_listing",
       "observed": "unknown",
       "reason": "http_403",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
       "consecutiveSuccesses": 0
     },
@@ -368,12 +368,12 @@
       "availabilityConsecutiveSuccesses": 2,
       "lastAvailabilityCheckAt": "2026-12-09T07:29:08+00:00",
       "availabilityReason": "html_200",
-      "lastHealthyAt": "2026-12-09T12:52:39+00:00",
+      "lastHealthyAt": "2026-12-10T04:14:55+00:00",
       "observed": "up",
       "reason": "http_200",
-      "checkedAt": "2026-12-09T12:52:39+00:00",
+      "checkedAt": "2026-12-10T04:14:55+00:00",
       "consecutiveFailures": 0,
-      "consecutiveSuccesses": 1
+      "consecutiveSuccesses": 2
     }
   },
   "maintenanceSourceUrls": []
