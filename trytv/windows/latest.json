@@ -1,8 +1,8 @@
 {
-    "schema":  1,
-    "version":  "1.8.2",
-    "downloadUrl":  "https://github.com/iiXDreemB52/TryTV-Client-Data/releases/download/windows-v1.8.2/TryTV-1.8.2-Windows-Setup.exe",
-    "sha256":  "2f74aa536a9a60b441edb3e993ef318452113adf277b8b940646aead0e9c0152",
-    "sizeBytes":  214228519,
-    "source":  "github-public-release"
+  "schema": 1,
+  "version": "1.8.3",
+  "downloadUrl": "https://github.com/iiXDreemB52/TryTV-Client-Data/releases/download/windows-v1.8.3/TryTV-1.8.3-Windows-Setup.exe",
+  "sha256": "fff5de7cd5acfd7468dbf5c96c5488959d7fa6a618af2767c45f408dfd0e90de",
+  "sizeBytes": 214421426,
+  "source": "github-public-release"
 }
